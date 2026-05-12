@@ -1,0 +1,24 @@
+{
+  "name": "three-outlook-quiz",
+  "version": "1.0.0",
+  "description": "🐱 喵喵三观测评 — 27 种人格 + 14 条精细维度的可爱风格三观测试，单文件零依赖",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build_quiz.js",
+    "test": "node test_quiz.js",
+    "test:real": "node test_real_clicks.js"
+  },
+  "keywords": [
+    "quiz",
+    "personality",
+    "neobrutalism",
+    "three-outlook",
+    "三观",
+    "测评",
+    "html"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
